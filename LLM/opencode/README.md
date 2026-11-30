@@ -8,12 +8,39 @@ Examples and configuration files for using OpenCode locally with ARC's hosted LL
 
 ## Usage
 
+### Project-specific installation
+
+Download the instructions into your project folder before starting a session.
+
 ```bash
 mkdir -p ~/my-arc-project
 cd ~/my-arc-project
-curl -o AGENTS.md https://raw.githubusercontent.com/AdvancedResearchComputing/examples/master/LLM/opencode/AGENTS.md
+curl -fL https://raw.githubusercontent.com/AdvancedResearchComputing/examples/master/LLM/opencode/AGENTS.md -o AGENTS.md
 opencode
 ```
+
+### Global installation
+
+To automatically load ARC's agent instructions across all OpenCode sessions, including the desktop application:
+
+```bash
+mkdir -p ~/.config/opencode
+curl -fL \
+  https://raw.githubusercontent.com/AdvancedResearchComputing/examples/master/LLM/opencode/AGENTS.md \
+  -o ~/.config/opencode/AGENTS.md
+```
+
+### Updating agent instructions
+
+To retrieve the latest ARC agent instructions, rerun:
+
+```bash
+curl -fL \
+  https://raw.githubusercontent.com/AdvancedResearchComputing/examples/master/LLM/opencode/AGENTS.md \
+  -o ~/.config/opencode/AGENTS.md
+```
+
+Start a new OpenCode session after updating. This command overwrites the existing global `AGENTS.md`; preserve any custom instructions before updating.
 
 ## Further reading
 
