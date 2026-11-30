@@ -51,6 +51,39 @@ nodes (`<cluster>N.arc.vt.edu`, e.g. `owl2.arc.vt.edu`). Dozens of users share a
 single login node at once. Everything below protects that shared node and the
 job queue.
 
+- **Use ARC-provided utilities first.** ARC maintains a collection of
+  cluster-aware commands in `/apps/common/useful_scripts`, available through
+  the `useful_scripts` module (loaded by default). Prefer these commands over
+  writing custom scripts, complex Slurm queries, or unnecessary filesystem
+  searches when performing cluster-related tasks.
+
+  - `showjobusage <jobid>` — inspect job CPU, memory, and GPU utilization.
+  - `showuserjobgpu` — check GPU utilization across your running GPU jobs.
+  - `getjobutilurl <jobid>` — obtain Grafana resource utilization dashboard URLs.
+  - `jobload <jobid>` — inspect node load for a running job.
+  - `showjobprocessesusage` — inspect per-process resource usage within a job.
+  - `nodestat` — check cluster node availability and states.
+  - `shownodeusage <node>` — inspect resource usage on a specific node.
+  - `loginusage` — inspect your resource usage and processes on a login node.
+  - `quota` — check storage quotas, Slurm accounts, and allocation balances.
+  - `showusage` — inspect allocation usage history and limits.
+  - `getusage` — inspect service unit usage by account, PI, or user.
+  - `showqos` — inspect Slurm QoS limits.
+  - `interact -A <account>` — start an interactive compute allocation.
+  - `gpumon` — monitor and log GPU statistics.
+  - `lmstat` — check software license server status.
+
+  Use `command -v <command>` to verify availability. If necessary, load
+  `module load useful_scripts` when on ARC. Inspect the installed script
+  or its usage information if arguments are unclear.
+
+  Select only the commands relevant to the current task. Do not execute
+  every diagnostic command indiscriminately or poll them in a loop.
+  Fall back to standard Slurm and Linux commands when additional information
+  is required or an ARC utility is unavailable.
+
+  Source: https://github.com/AdvancedResearchComputing/useful_scripts
+
 - **Never compute on a login node.** Login nodes are capped at 8 cores / 32 GB
   per user and exist for editing, searching, staging, and submitting jobs — not
   analysis. Anything heavier than ~2–3 minutes or more than a couple of cores
