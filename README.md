@@ -1,5 +1,5 @@
 # Examples
-Advanced Research Computing (**ARC** https://www.arc.vt.edu)  hosts this GH example repo to show how to use different softwares on the clusters.
+Advanced Research Computing (**ARC** https://www.arc.vt.edu)  hosts this GH example repo to show how to use different software on the clusters.
 
 ### How to use
 To use this repo and run them on the ARC clusters, one may do this in two different ways:
@@ -9,7 +9,7 @@ To use this repo and run them on the ARC clusters, one may do this in two differ
 
 ### Comments/Useful Links
 We are actively updating and adding new examples, so please feel free to reach out if you want an example that is not included yet.
-Also, if you need further clarification, please submit a **help ticket**: https://arc.vt.edu/help  or attend our **office hours**: https://arc.vt.edu/office-hours.
+Also, if you need further clarification, please submit a **help ticket**: https://arc.vt.edu/help  or attend our **office hours**: https://arc.vt.edu/office-hours.
 
 An ARC user will need to know which project/allocation they have access to and that information can be found on **Coldfront**: https://coldfront.arc.vt.edu/.
 
