@@ -2,7 +2,7 @@
 ########################################
 # Job Identification & Runtime         #
 ########################################
-#SBATCH --job-name=parabricks_WGS_t4testing     # Job name
+#SBATCH --job-name=parabricks_WGS_t4example     # Job name
 #SBATCH --account=<slurm_account_name>          # Account name
 #SBATCH --time=00:20:00                         # Time limit (HH:MM:SS)
 #SBATCH --partition=t4_normal_q                 # Partition name
