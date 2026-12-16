@@ -2,7 +2,7 @@
 ########################################
 # Job Identification & Runtime         #
 ########################################
-#SBATCH --job-name=bam2cram_example_multiple             # Job name
+#SBATCH --job-name=bam2cram_example_multiple    # Job name
 #SBATCH --account=<slurm_account_name>          # Account name
 #SBATCH --time=00:05:00                         # Time limit (HH:MM:SS)
 #SBATCH --partition=normal_q                    # Partition name
